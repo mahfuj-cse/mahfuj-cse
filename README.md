@@ -41,7 +41,7 @@ class AbdullahAlMahfuj:
 
 > Client codebases are private — each project below links to a public case study covering the problem, architecture and my role.
 
-### 📱 Capsle Stories — Social Storytelling Platform · *2024 – Present*
+### 📱 Capsle Stories — Social Storytelling Platform · *2024 – Aug 2026*
 **Backend & System Architect** · Client: USA 🇺🇸 · 🔗 [capslestories.com](https://capslestories.com) · 📖 [Case study](https://dev-mahfuj.netlify.app/project/capsle-stories)
 
 A family-focused social platform for capturing and preserving life stories.
@@ -77,7 +77,7 @@ Schema-defined **MCP tools** that let an LLM search, analyze and report on real-
 
 <br/>
 
-### 📰 PressRisk / CTFN — Financial Intelligence & M&A Research · *2022 – Present*
+### 📰 PressRisk / CTFN — Financial Intelligence & M&A Research · *2022 – Dec 2026*
 **Full-Stack Engineer (Laravel)** · Client: USA 🇺🇸 · Long-term part-time · 📖 [Case study](https://dev-mahfuj.netlify.app/project/pressrisk-ctfn)
 
 A subscriber platform for M&A news, regulatory tracking and analyst research.
@@ -98,12 +98,6 @@ End-to-end olympiad platform: registration, exams, question banks, scoring and a
 - 🧪 **Exam engine** — multi-round olympiads, timed attempts, submissions, scoring and leaderboards
 - 🔔 Rule-based email/SMS notifications and admin audit logging
 - 🏗️ **FastAPI** + Tortoise ORM (PostgreSQL), Redis and AWS S3, with a **Next.js** frontend
-
-<br/>
-
-## 🚧 Currently Building
-
-**A local-first AI coding workspace** — an agentic coding environment with reusable custom skills, built on the **Claude Agent SDK** with a **FastAPI** backend and **Next.js** frontend.
 
 <br/>
 
