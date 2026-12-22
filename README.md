@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0b2a22,50:0f5c45,100:4a2c8f&text=Abdullah%20Al%20Mahfuj&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Software%20Architect%20%C2%B7%20AI%20%26amp%3B%20Backend%20Engineer&descSize=19&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0b2a22,50:0f5c45,100:4a2c8f&text=Abdullah%20Al%20Mahfuj&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Full-Stack%20Software%20Engineer&descSize=19&descAlignY=58&animation=fadeIn" width="100%"/>
 
 <!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=12E29A&center=true&vCenter=true&width=640&lines=Software+Architect+%C2%B7+7%2B+Years+Experience;AI+%26+Backend+Engineer;RAG+Pipelines+%C2%B7+AI+Agents+%C2%B7+MCP+Servers;Scalable+Backends%2C+Architecture+to+Production)](https://dev-mahfuj.netlify.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=12E29A&center=true&vCenter=true&width=640&lines=AI+Engineer;Full-Stack+Software+Engineer;RAG+Pipelines+%C2%B7+AI+Agents+%C2%B7+MCP+Servers;Scalable+Backends%2C+Architecture+to+Production)](https://dev-mahfuj.netlify.app)
 
 <br/>
 
@@ -19,8 +19,8 @@
 ```python
 class AbdullahAlMahfuj:
     def __init__(self):
-        self.role       = "Software Architect | AI & Backend Engineer"
-        self.experience = "7+ years"
+        self.role       = "AI Engineer | Full-Stack Software Engineer"
+        self.experience = "Backend, full-stack & AI product development"
         self.location   = "Bangladesh 🇧🇩"
         self.focus      = ["AI Agents & RAG Systems", "MCP Servers & Tool-Calling",
                            "Scalable Backend Architecture"]
@@ -30,7 +30,7 @@ class AbdullahAlMahfuj:
 ```
 
 - 🤖 **AI Engineer** — RAG pipelines, chatbots and autonomous agents with **LangChain / LangGraph** and **PydanticAI**, plus custom **MCP servers & clients**
-- 🏗️ **Software Architect** — scalable, maintainable backends designed end to end, from architecture to production
+- 🏗️ **Full-Stack Software Engineer** — scalable, maintainable backends designed end to end, from architecture to production
 - 🇺🇸 **Remote for US clients** — owning backends for social, fintech, real-estate and AI products
 - 🌱 **Currently exploring** — multi-agent orchestration and LLM evaluation systems
 - 🗂️ **Full case studies & architecture diagrams** → **[dev-mahfuj.netlify.app](https://dev-mahfuj.netlify.app)**
